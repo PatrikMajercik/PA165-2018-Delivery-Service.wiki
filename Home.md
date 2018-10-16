@@ -9,3 +9,4 @@ Create a system for management of deliveries for a delivery service. Each delive
 * 456618	Terem, Tomáš
 * 422235	Majerčík, Patrik **Teamleader**
 ## UML
+[UML](https://github.com/PatrikMajercik/PA165-2018-Delivery-Service/wiki/UML)
