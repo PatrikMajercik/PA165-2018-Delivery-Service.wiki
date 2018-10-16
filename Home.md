@@ -6,4 +6,4 @@ Create a system for management of deliveries for a delivery service. Each delive
 ## Team members
 * 433701	Gavlas, Jakub
 * 456618	Terem, Tomáš
-* 422235	Majerčík, Patrik Teamleader
+* 422235	Majerčík, Patrik **Teamleader**
