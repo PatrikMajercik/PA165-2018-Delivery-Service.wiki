@@ -4,6 +4,6 @@
 Create a system for management of deliveries for a delivery service. Each delivery should contain information about the delivery itself, the customer, the goods delivered and the person performing the delivery. 
 
 ## Team members
-433701	Gavlas, Jakub
-456618	Terem, Tomáš
-422235	Majerčík, Patrik Teamleader
+* 433701	Gavlas, Jakub
+* 456618	Terem, Tomáš
+* 422235	Majerčík, Patrik Teamleader
